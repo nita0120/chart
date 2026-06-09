@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">  
+
+<title>學生出國交流分析</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+
+</head>
+
+<body>
+
+<h1>臺灣大專校院學生出國進修交流分析</h1>
+
+<select id="yearSelect">
+<option value="all">全部年度</option>
+</select>
+
+<select id="regionSelect">
+<option value="all">全部區域</option>
+</select>
+
+<select id="typeSelect">
+<option value="all">全部設立別</option>
+</select>
+
+
+<div class="card">
+
+    <h2>歷年交流人數趨勢</h2>
+
+    <div class="flourish-embed flourish-chart" data-src="visualisation/29310157"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/29310157/thumbnail" width="100%" alt="chart visualization" /></noscript></div>
+
+</div>
+
+<div class="card">
+
+    <h2>總交流人數</h2>
+
+</div>
+
+<div id="totalCount">
+0
+</div>
+
+</div>
+
+<div class="card">
+
+
+    <h2>熱門交流地區</h2>
+
+<div class="flourish-embed flourish-hierarchy" data-src="visualisation/29307806"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/29307806/thumbnail" width="100%" alt="hierarchy visualization" /></noscript></div>
+</div>
+
+<h2>熱門交流國家 TOP10</h2>
+
+<div id="countryRanking"></div>
+
+<div class="card">
+    <div class="flourish-embed flourish-chart" data-src="visualisation/29308039"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/29308039/thumbnail" width="100%" alt="chart visualization" /></noscript></div>
+
+    <h2>熱門學校 TOP10</h2>
+
+    <div id="schoolRanking"></div>
+    <div class="flourish-embed flourish-chart" data-src="visualisation/29308095"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/29308095/thumbnail" width="100%" alt="chart visualization" /></noscript></div>
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
